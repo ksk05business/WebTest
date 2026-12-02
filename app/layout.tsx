@@ -68,6 +68,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full flex flex-col">
         {children}
         <Footer />
+        {/* 運営者の閲覧をGAから除外する目印。`?internal=1` を一度開くとそのブラウザに保存され、`?internal=0` で解除。GA側のデータフィルタ(traffic_type=internal)で除外する */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var m=location.search.match(/[?&]internal=([01])/);if(m){if(m[1]==="1"){localStorage.setItem("internalTraffic","1")}else{localStorage.removeItem("internalTraffic")}}if(localStorage.getItem("internalTraffic")==="1"){window.dataLayer=window.dataLayer||[];window.dataLayer.push(function(){return arguments}("set",{traffic_type:"internal"}))}}catch(e){}`,
+          }}
+        />
         <GoogleAnalytics gaId="G-7XKL85P358" />
       </body>
     </html>
