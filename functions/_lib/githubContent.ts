@@ -54,6 +54,36 @@ export async function githubGetFile(
   return { content: base64ToUtf8(data.content), sha: data.sha };
 }
 
+// 複数ファイルの本文を1回のGraphQLリクエストでまとめて取得する（pathをキーにした本文のMapを返す）。
+// Cloudflare Pages Functions（無料プラン）は1リクエストあたりのサブリクエストが50回までのため、
+// 記事数ぶんgithubGetFileを呼ぶ一覧取得は記事が約49本を超えると例外で落ちる。それを避けるための関数。
+// 取得失敗（通信エラー・GraphQLエラー）はnullを返す。バイナリ・巨大ファイル等で本文が取れない個別ファイルはMapに含めない。
+export async function githubGetFilesText(token: string, filePaths: string[]): Promise<Map<string, string> | null> {
+  if (filePaths.length === 0) return new Map();
+  const fields = filePaths
+    .map((p, i) => `f${i}: object(expression: ${JSON.stringify(`${BRANCH}:${p}`)}) { ... on Blob { text } }`)
+    .join("\n");
+  const query = `query { repository(owner: ${JSON.stringify(OWNER)}, name: ${JSON.stringify(REPO)}) { ${fields} } }`;
+  const res = await fetch("https://api.github.com/graphql", {
+    method: "POST",
+    headers: { ...githubHeaders(token), "Content-Type": "application/json" },
+    body: JSON.stringify({ query }),
+  });
+  if (!res.ok) return null;
+  const json = (await res.json()) as {
+    data?: { repository?: Record<string, { text?: string | null } | null> };
+    errors?: unknown;
+  };
+  const repo = json.data?.repository;
+  if (!repo) return null;
+  const result = new Map<string, string>();
+  filePaths.forEach((p, i) => {
+    const text = repo[`f${i}`]?.text;
+    if (typeof text === "string") result.set(p, text);
+  });
+  return result;
+}
+
 // 新規作成時はshaを省略する。更新時は直前に取得したshaを渡し、その間に他の変更が入っていた場合
 // （楽観的ロック）はGitHubが409/422を返すため"conflict"として区別する。
 export async function githubPutFile(

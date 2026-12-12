@@ -1,6 +1,6 @@
 import { checkAdminAuth } from "../../_lib/adminAuth";
 import { parseBlogMdx, serializeBlogMdx } from "../../_lib/blogFrontmatter";
-import { githubGetFile, githubListDir, githubPutFile } from "../../_lib/githubContent";
+import { githubGetFile, githubGetFilesText, githubListDir, githubPutFile } from "../../_lib/githubContent";
 
 interface Env {
   ADMIN_API_TOKEN?: string;
@@ -36,30 +36,39 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   }
 
   const mdxEntries = entries.filter((e) => e.type === "file" && e.name.endsWith(".mdx"));
-  const posts = await Promise.all(
-    mdxEntries.map(async (e): Promise<BlogPostListItem | null> => {
-      const slug = e.name.replace(/\.mdx$/, "");
-      const file = await githubGetFile(token, e.path);
-      if (!file) return null;
-      const parsed = parseBlogMdx(file.content);
-      if (!parsed) return null;
-      return {
-        slug,
-        title: parsed.title,
-        description: parsed.description,
-        date: parsed.date,
-        tags: parsed.tags,
-        draft: parsed.draft,
-        sha: e.sha,
-      };
-    })
-  );
+  // 記事ごとにContents APIを呼ぶとサブリクエスト数（無料プランは50回まで）を超えて落ちるため、
+  // 全記事の本文をGraphQLで1回にまとめて取得する。
+  let texts: Map<string, string> | null = null;
+  try {
+    texts = await githubGetFilesText(
+      token,
+      mdxEntries.map((e) => e.path)
+    );
+  } catch {
+    texts = null;
+  }
+  if (texts === null) {
+    return Response.json({ error: "記事の取得に失敗しました" }, { status: 502 });
+  }
 
-  return Response.json({
-    posts: posts
-      .filter((p): p is BlogPostListItem => p !== null)
-      .sort((a, b) => (a.date < b.date ? 1 : -1)),
-  });
+  const posts: BlogPostListItem[] = [];
+  for (const e of mdxEntries) {
+    const content = texts.get(e.path);
+    if (content === undefined) continue;
+    const parsed = parseBlogMdx(content);
+    if (!parsed) continue;
+    posts.push({
+      slug: e.name.replace(/\.mdx$/, ""),
+      title: parsed.title,
+      description: parsed.description,
+      date: parsed.date,
+      tags: parsed.tags,
+      draft: parsed.draft,
+      sha: e.sha,
+    });
+  }
+
+  return Response.json({ posts: posts.sort((a, b) => (a.date < b.date ? 1 : -1)) });
 };
 
 // 新規記事の作成。同じslugのファイルが既に存在する場合は409を返す。
