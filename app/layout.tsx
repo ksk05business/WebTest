@@ -30,9 +30,6 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   keywords: SITE_KEYWORDS,
-  alternates: {
-    canonical: "/",
-  },
   icons: {
     icon: "/icon.svg",
   },

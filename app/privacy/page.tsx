@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PrivacyContent } from "@/src/components/PrivacyContent";
+
+export const metadata: Metadata = {
+  title: "プライバシーポリシー",
+  description: "Webテストナビの個人情報の取り扱い（プライバシーポリシー）です。",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function PrivacyPage() {
   return (

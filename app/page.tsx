@@ -1,5 +1,6 @@
 import { TrackedLink } from "@/src/components/TrackedLink";
 import Link from "next/link";
+import type { Metadata } from "next";
 import {
   AlertTriangle,
   BarChart3,
@@ -253,6 +254,11 @@ function LineMiniIcon({ className = "h-4 w-4" }: { className?: string }) {
     </span>
   );
 }
+
+// canonicalはlayoutの共通指定ではなく各ページで持つ（共通指定だと、canonicalを持たない別ページがすべてトップの複製と見なされるため）。
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
