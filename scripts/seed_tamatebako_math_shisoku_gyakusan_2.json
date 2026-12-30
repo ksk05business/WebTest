@@ -1,0 +1,724 @@
+{
+  "questions": [
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□－461＝728",
+      "options": [
+        "267",
+        "1099",
+        "1179",
+        "1189",
+        "1289"
+      ],
+      "correctAnswer": 3,
+      "explanation": [
+        "□＝728＋461＝1189"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□÷8＝17＋23",
+      "options": [
+        "5",
+        "310",
+        "320",
+        "330",
+        "350"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "□＝（17＋23）×8＝40×8＝320"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n38×5＝□×20＋30",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "38×5＝190です。190＝□×20＋30より、□＝（190－30）÷20＝160÷20＝8"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□－347＝589",
+      "options": [
+        "242",
+        "926",
+        "936",
+        "946",
+        "1036"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "□＝589＋347＝936"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□÷11＝19＋26",
+      "options": [
+        "41",
+        "470",
+        "495",
+        "505",
+        "520"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "□＝（19＋26）×11＝45×11＝495"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n42×4＝□×14＋28",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "42×4＝168です。168＝□×14＋28より、□＝（168－28）÷14＝140÷14＝10"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□－758＝613",
+      "options": [
+        "145",
+        "1271",
+        "1361",
+        "1371",
+        "1471"
+      ],
+      "correctAnswer": 3,
+      "explanation": [
+        "□＝613＋758＝1371"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□÷13＝27＋19",
+      "options": [
+        "33",
+        "580",
+        "598",
+        "610",
+        "624"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "□＝（27＋19）×13＝46×13＝598"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n61×3＝□×15＋33",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "61×3＝183です。183＝□×15＋33より、□＝（183－33）÷15＝150÷15＝10"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n0.72÷0.9＝□",
+      "options": [
+        "4/5",
+        "5/4",
+        "2/5",
+        "9/10",
+        "7/8"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "0.72÷0.9＝72/90＝4/5"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□×0.002＝0.4×0.3",
+      "options": [
+        "6",
+        "60",
+        "600",
+        "0.6",
+        "6000"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "0.4×0.3＝0.12です。□＝0.12÷0.002＝60"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n50×□÷0.5＝70",
+      "options": [
+        "7/10",
+        "3/5",
+        "4/5",
+        "1/2",
+        "9/10"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "□＝（70×0.5）÷50＝35÷50＝7/10"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n0.56÷0.8＝□",
+      "options": [
+        "7/10",
+        "10/7",
+        "7",
+        "7/100",
+        "4/5"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "0.56÷0.8＝56/80＝7/10"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□×0.005＝0.5×0.3",
+      "options": [
+        "3",
+        "30",
+        "300",
+        "0.3",
+        "3000"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "0.5×0.3＝0.15です。□＝0.15÷0.005＝30"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n20×□÷0.4＝30",
+      "options": [
+        "3/5",
+        "2/5",
+        "4/5",
+        "1/2",
+        "7/10"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "□＝（30×0.4）÷20＝12÷20＝3/5"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n3/8 ＋ □＝0.925",
+      "options": [
+        "11/20",
+        "9/20",
+        "3/5",
+        "3/4",
+        "1/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "3/8＝0.375です。□＝0.925－0.375＝0.55＝11/20"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n0.65＋□＝9/20 ＋ 13/20",
+      "options": [
+        "0.4",
+        "0.45",
+        "0.5",
+        "0.55",
+        "0.6"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "9/20＋13/20＝22/20＝1.1です。□＝1.1－0.65＝0.45"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n21/8 ÷ 7/16＝□ × 3",
+      "options": [
+        "1",
+        "1.5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "21/8÷7/16＝21/8×16/7＝336/56＝6です。6＝□×3より、□＝2"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n5/12 ＋ □＝1.25",
+      "options": [
+        "5/6",
+        "3/4",
+        "5/8",
+        "7/8",
+        "2/3"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "5/12＝0.41666…です。□＝1.25－0.41666…＝0.8333…＝5/6"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n0.75＋□＝17/20 ＋ 3/20",
+      "options": [
+        "0.2",
+        "0.25",
+        "0.3",
+        "0.35",
+        "0.4"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "17/20＋3/20＝20/20＝1です。□＝1－0.75＝0.25"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n25/6 ÷ 5/12＝□ × 2",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "25/6÷5/12＝25/6×12/5＝300/30＝10です。10＝□×2より、□＝5"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n480の□%＝72",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "18",
+        "20"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "72÷480＝0.15です。□＝0.15×100＝15"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□の55%＝440",
+      "options": [
+        "720",
+        "760",
+        "800",
+        "840",
+        "880"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "□×0.55＝440より、□＝440÷0.55＝800"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□＝17/68",
+      "options": [
+        "17%",
+        "20%",
+        "25%",
+        "34%",
+        "68%"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "17÷68＝0.25より、25%"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n360の□%＝126",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "35",
+        "38"
+      ],
+      "correctAnswer": 3,
+      "explanation": [
+        "126÷360＝0.35です。□＝0.35×100＝35"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□の72%＝504",
+      "options": [
+        "620",
+        "650",
+        "680",
+        "700",
+        "720"
+      ],
+      "correctAnswer": 3,
+      "explanation": [
+        "□×0.72＝504より、□＝504÷0.72＝700"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい。\n\n□＝27/60",
+      "options": [
+        "21%",
+        "30%",
+        "40%",
+        "45%",
+        "60%"
+      ],
+      "correctAnswer": 3,
+      "explanation": [
+        "27÷60＝0.45より、45%"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n□×18＋□×2＝5×24",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "5×24＝120です。（18＋2）×□＝120より、□＝120÷20＝6"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n□×□＋64＝185",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "185－64＝121です。121＝11×11なので、□＝11"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n108÷□＝□×3",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "36"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "式を変形すると□×□＝108÷3＝36なので、□＝6"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n□×14＋□×6＝4×25",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "4×25＝100です。（14＋6）×□＝100より、□＝100÷20＝5"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n□×□＋50＝275",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "correctAnswer": 3,
+      "explanation": [
+        "275－50＝225です。225＝15×15なので、□＝15"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n98÷□＝□×2",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "14",
+        "49"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "式を変形すると□×□＝98÷2＝49なので、□＝7"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n□×16＋□×9＝6×25",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "6×25＝150です。（16＋9）×□＝150より、□＝150÷25＝6"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n□×□＋31＝320",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "correctAnswer": 3,
+      "explanation": [
+        "320－31＝289です。289＝17×17なので、□＝17"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    },
+    {
+      "category": "tamatebako_math",
+      "subCategory": "四則逆算",
+      "title": null,
+      "questionText": "次の計算式を解き、最も適切なものを一つ選びなさい（□には同じ値が入る）。\n\n200÷□＝□×2",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "20",
+        "50"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "式を変形すると□×□＝200÷2＝100なので、□＝10"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "オリジナルで書き下ろした計算問題（既存教材からの引用なし）。"
+    }
+  ]
+}

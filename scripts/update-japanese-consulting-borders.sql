@@ -1,0 +1,15 @@
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'S', description = 'テストセンターのボーダーが極めて高い。別途独自の論述試験もあり。' WHERE id = 348 AND company_name = '野村総合研究所';
+UPDATE company_borders SET test_type = '玉手箱', border_level = 'B', description = '玉手箱を使用。年度・選考ルートによりSPI3の場合あり。' WHERE id = 349 AND company_name = 'ベイカレント・コンサルティング';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'S', description = 'テストセンターのボーダーが最難関レベル。' WHERE id = 376 AND company_name = '三菱総合研究所';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'A', description = 'SPI3（テストセンター）を使用した適性検査を実施。' WHERE id = 377 AND company_name = 'P&Eディレクションズ';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'A', description = 'SPI3のテストセンター受検を実施。' WHERE id = 411 AND company_name = 'アビームコンサルティング';
+UPDATE company_borders SET test_type = 'TG-WEB', border_level = 'S', description = 'TG-WEBを使用した適性検査を実施。' WHERE id = 413 AND company_name = '三菱UFJリサーチ&コンサルティング';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'A', description = 'SPI3を使用した適性検査を実施。' WHERE id = 414 AND company_name = '日本総合研究所';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'A', description = 'SPI3のテストセンター受検を実施。' WHERE id = 442 AND company_name = 'クニエ';
+UPDATE company_borders SET test_type = 'TG-WEB', border_level = 'A', description = 'TG-WEBを使用した適性検査を実施。' WHERE id = 443 AND company_name = 'シグマクシス';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。一部IT部門等では出題形式が異なる場合あり。' WHERE id = 444 AND company_name = '大和総研';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'A', description = 'SPI3を使用した適性検査を実施。' WHERE id = 445 AND company_name = '日本経営システム';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用した適性検査を実施。' WHERE id = 446 AND company_name = 'タナベ経営';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用した適性検査を実施。' WHERE id = 447 AND company_name = 'リブ・コンサルティング';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用した適性検査を実施。' WHERE id = 448 AND company_name = '山田コンサルティンググループ';
+UPDATE company_borders SET test_type = '独自形式', border_level = 'A', description = '独自の論理・アルゴリズムテスト等を実施。' WHERE id = 449 AND company_name = 'フューチャー';

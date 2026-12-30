@@ -1,0 +1,574 @@
+{
+  "questions": [
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Great Pyramid of Giza",
+      "questionText": "The Great Pyramid of Giza, built as a tomb for the Egyptian pharaoh Khufu around 2560 BCE, was the tallest man-made structure in the world for more than 3,800 years, a record unmatched until the construction of Lincoln Cathedral in England. The pyramid was originally covered in polished white limestone casing stones, which gave it a smooth, gleaming surface that has since been lost due to erosion and stone removal over the centuries. Historians still debate exactly how ancient builders transported and lifted the massive stone blocks, some weighing several tons, without the aid of modern machinery. Contrary to a popular myth, the pyramid was not built by slaves but primarily by paid laborers, according to evidence found in nearby worker settlements.\n\n【設問】\nThe Great Pyramid of Giza held its record as the tallest man-made structure for less than one hundred years.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「for more than 3,800 years」とあり、100年未満どころか非常に長期間その記録を保持していました。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13110
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Great Pyramid of Giza",
+      "questionText": "The Great Pyramid of Giza, built as a tomb for the Egyptian pharaoh Khufu around 2560 BCE, was the tallest man-made structure in the world for more than 3,800 years, a record unmatched until the construction of Lincoln Cathedral in England. The pyramid was originally covered in polished white limestone casing stones, which gave it a smooth, gleaming surface that has since been lost due to erosion and stone removal over the centuries. Historians still debate exactly how ancient builders transported and lifted the massive stone blocks, some weighing several tons, without the aid of modern machinery. Contrary to a popular myth, the pyramid was not built by slaves but primarily by paid laborers, according to evidence found in nearby worker settlements.\n\n【設問】\nThe Great Pyramid was originally covered with polished white limestone casing stones.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13110
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Great Pyramid of Giza",
+      "questionText": "The Great Pyramid of Giza, built as a tomb for the Egyptian pharaoh Khufu around 2560 BCE, was the tallest man-made structure in the world for more than 3,800 years, a record unmatched until the construction of Lincoln Cathedral in England. The pyramid was originally covered in polished white limestone casing stones, which gave it a smooth, gleaming surface that has since been lost due to erosion and stone removal over the centuries. Historians still debate exactly how ancient builders transported and lifted the massive stone blocks, some weighing several tons, without the aid of modern machinery. Contrary to a popular myth, the pyramid was not built by slaves but primarily by paid laborers, according to evidence found in nearby worker settlements.\n\n【設問】\nPharaoh Khufu personally supervised the daily construction work at the pyramid site.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文にはピラミッドの建設方法や労働者についての記述はありますが、ファラオ自身が現場を日々監督していたかどうかは書かれていません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13110
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of the Marathon",
+      "questionText": "The modern marathon race takes its name and inspiration from the legend of a Greek soldier named Pheidippides, who is said to have run from the battlefield of Marathon to Athens to announce a Greek military victory over the Persians in 490 BCE, before collapsing and dying from exhaustion. Historians note that this specific story does not appear in the earliest surviving accounts of the battle and may have been embellished or combined with other legends over the centuries. When the modern Olympic Games were revived in 1896, organizers created a long-distance race in honor of this legend, though the distance was not standardized at 26.2 miles until the 1908 London Olympics. The unusual length was reportedly set so the race could finish in front of the royal viewing box at Windsor Castle.\n\n【設問】\nThe marathon distance of 26.2 miles was standardized from the very first modern Olympics in 1896.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「the distance was not standardized at 26.2 miles until the 1908 London Olympics」とあり、1896年の時点では標準化されていませんでした。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13111
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of the Marathon",
+      "questionText": "The modern marathon race takes its name and inspiration from the legend of a Greek soldier named Pheidippides, who is said to have run from the battlefield of Marathon to Athens to announce a Greek military victory over the Persians in 490 BCE, before collapsing and dying from exhaustion. Historians note that this specific story does not appear in the earliest surviving accounts of the battle and may have been embellished or combined with other legends over the centuries. When the modern Olympic Games were revived in 1896, organizers created a long-distance race in honor of this legend, though the distance was not standardized at 26.2 miles until the 1908 London Olympics. The unusual length was reportedly set so the race could finish in front of the royal viewing box at Windsor Castle.\n\n【設問】\nThe story of Pheidippides collapsing and dying does not appear in the earliest surviving accounts of the battle.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13111
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of the Marathon",
+      "questionText": "The modern marathon race takes its name and inspiration from the legend of a Greek soldier named Pheidippides, who is said to have run from the battlefield of Marathon to Athens to announce a Greek military victory over the Persians in 490 BCE, before collapsing and dying from exhaustion. Historians note that this specific story does not appear in the earliest surviving accounts of the battle and may have been embellished or combined with other legends over the centuries. When the modern Olympic Games were revived in 1896, organizers created a long-distance race in honor of this legend, though the distance was not standardized at 26.2 miles until the 1908 London Olympics. The unusual length was reportedly set so the race could finish in front of the royal viewing box at Windsor Castle.\n\n【設問】\nPheidippides was awarded a medal for his run to Athens.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文には彼の伝説的な走りとその後の死について書かれていますが、表彰やメダルについての記述はありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13111
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Magna Carta",
+      "questionText": "The Magna Carta, meaning \"Great Charter\" in Latin, was signed by King John of England in 1215 after a group of rebellious barons forced him to agree to limits on royal power. Among its provisions was the idea that the king could not levy certain taxes without the consent of a council, an early step toward the concept of representative government. Although the original document was annulled by the Pope within weeks of its signing at King John's request, later versions of the charter were reissued by subsequent English monarchs and gradually became a cornerstone of English law. Today, only a handful of original copies of the 1215 Magna Carta are known to survive, and they are kept in various institutions, including the British Library.\n\n【設問】\nThe Magna Carta was signed by King John of England in 1215.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13112
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Magna Carta",
+      "questionText": "The Magna Carta, meaning \"Great Charter\" in Latin, was signed by King John of England in 1215 after a group of rebellious barons forced him to agree to limits on royal power. Among its provisions was the idea that the king could not levy certain taxes without the consent of a council, an early step toward the concept of representative government. Although the original document was annulled by the Pope within weeks of its signing at King John's request, later versions of the charter were reissued by subsequent English monarchs and gradually became a cornerstone of English law. Today, only a handful of original copies of the 1215 Magna Carta are known to survive, and they are kept in various institutions, including the British Library.\n\n【設問】\nKing John signed the Magna Carta willingly, without any pressure from his barons.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「a group of rebellious barons forced him to agree」とあり、圧力を受けて署名したことが分かります。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13112
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Magna Carta",
+      "questionText": "The Magna Carta, meaning \"Great Charter\" in Latin, was signed by King John of England in 1215 after a group of rebellious barons forced him to agree to limits on royal power. Among its provisions was the idea that the king could not levy certain taxes without the consent of a council, an early step toward the concept of representative government. Although the original document was annulled by the Pope within weeks of its signing at King John's request, later versions of the charter were reissued by subsequent English monarchs and gradually became a cornerstone of English law. Today, only a handful of original copies of the 1215 Magna Carta are known to survive, and they are kept in various institutions, including the British Library.\n\n【設問】\nThe barons who opposed King John later became close allies of his son.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文にはマグナ・カルタの成立経緯と現存する写本については書かれていますが、反乱貴族とジョン王の息子との関係については記述がありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13112
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Pompeii and Mount Vesuvius",
+      "questionText": "In 79 CE, the Roman city of Pompeii was buried under volcanic ash and pumice after the sudden eruption of Mount Vesuvius, preserving much of the city, along with the remains of many of its residents, in remarkable detail. The eruption happened so quickly that many victims were caught in the middle of daily activities, and the ash that covered them later hardened, leaving cavities that archaeologists filled with plaster to create detailed casts of the victims' final moments. Pompeii remained buried and largely forgotten for over 1,500 years until its rediscovery in the 16th century, with systematic excavations beginning in the 18th century. Mount Vesuvius remains an active volcano today and is considered one of the most dangerous in the world due to the large population living near its base.\n\n【設問】\nPompeii was buried following the eruption of Mount Vesuvius in 79 CE.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13113
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Pompeii and Mount Vesuvius",
+      "questionText": "In 79 CE, the Roman city of Pompeii was buried under volcanic ash and pumice after the sudden eruption of Mount Vesuvius, preserving much of the city, along with the remains of many of its residents, in remarkable detail. The eruption happened so quickly that many victims were caught in the middle of daily activities, and the ash that covered them later hardened, leaving cavities that archaeologists filled with plaster to create detailed casts of the victims' final moments. Pompeii remained buried and largely forgotten for over 1,500 years until its rediscovery in the 16th century, with systematic excavations beginning in the 18th century. Mount Vesuvius remains an active volcano today and is considered one of the most dangerous in the world due to the large population living near its base.\n\n【設問】\nMount Vesuvius is no longer an active volcano today.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「Mount Vesuvius remains an active volcano today」とあり、設問文とは逆です。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13113
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Pompeii and Mount Vesuvius",
+      "questionText": "In 79 CE, the Roman city of Pompeii was buried under volcanic ash and pumice after the sudden eruption of Mount Vesuvius, preserving much of the city, along with the remains of many of its residents, in remarkable detail. The eruption happened so quickly that many victims were caught in the middle of daily activities, and the ash that covered them later hardened, leaving cavities that archaeologists filled with plaster to create detailed casts of the victims' final moments. Pompeii remained buried and largely forgotten for over 1,500 years until its rediscovery in the 16th century, with systematic excavations beginning in the 18th century. Mount Vesuvius remains an active volcano today and is considered one of the most dangerous in the world due to the large population living near its base.\n\n【設問】\nArchaeologists have found evidence that some Pompeii residents escaped the city before the eruption.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文には被害者の姿を石膏で型取りしたことは書かれていますが、脱出できた住民がいたかどうかについては記述がありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13113
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Dolphin Echolocation",
+      "questionText": "Dolphins use a biological sonar system called echolocation to navigate and hunt in water where visibility is often poor. They produce rapid clicking sounds that travel through the water and bounce off nearby objects, and by listening to the returning echoes, dolphins can determine the size, shape, distance, and even the internal structure of an object. This ability allows dolphins to detect prey hidden beneath the sand or distinguish between different types of fish without relying on eyesight at all. Some researchers believe dolphins may also use echolocation clicks to communicate information about their surroundings to other members of their pod.\n\n【設問】\nDolphins use echolocation to help them navigate and hunt underwater.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13114
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Dolphin Echolocation",
+      "questionText": "Dolphins use a biological sonar system called echolocation to navigate and hunt in water where visibility is often poor. They produce rapid clicking sounds that travel through the water and bounce off nearby objects, and by listening to the returning echoes, dolphins can determine the size, shape, distance, and even the internal structure of an object. This ability allows dolphins to detect prey hidden beneath the sand or distinguish between different types of fish without relying on eyesight at all. Some researchers believe dolphins may also use echolocation clicks to communicate information about their surroundings to other members of their pod.\n\n【設問】\nDolphin echolocation relies entirely on eyesight rather than sound.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「without relying on eyesight at all」とあり、視覚には頼っていません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13114
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Dolphin Echolocation",
+      "questionText": "Dolphins use a biological sonar system called echolocation to navigate and hunt in water where visibility is often poor. They produce rapid clicking sounds that travel through the water and bounce off nearby objects, and by listening to the returning echoes, dolphins can determine the size, shape, distance, and even the internal structure of an object. This ability allows dolphins to detect prey hidden beneath the sand or distinguish between different types of fish without relying on eyesight at all. Some researchers believe dolphins may also use echolocation clicks to communicate information about their surroundings to other members of their pod.\n\n【設問】\nWhales are unable to use any form of echolocation.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文にはイルカのエコーロケーションについて詳しく書かれていますが、クジラについての記述はありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13114
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of Paper Money",
+      "questionText": "Paper money was first used in China during the Tang Dynasty, around the 7th century CE, initially as a form of promissory note used by merchants to avoid carrying large amounts of heavy metal coins over long distances. By the time of the Song Dynasty, the government had begun issuing standardized paper currency backed by the state, making it one of the earliest examples of officially sanctioned paper money in the world. When the Italian explorer Marco Polo traveled to China in the 13th century, he wrote extensively about the Chinese use of paper currency, a concept that was still unfamiliar to most Europeans at the time. Paper money did not become widely used in Europe until several centuries later, as governments and banks gradually developed the financial systems needed to support it.\n\n【設問】\nPaper money was first used in China.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文冒頭にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13115
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of Paper Money",
+      "questionText": "Paper money was first used in China during the Tang Dynasty, around the 7th century CE, initially as a form of promissory note used by merchants to avoid carrying large amounts of heavy metal coins over long distances. By the time of the Song Dynasty, the government had begun issuing standardized paper currency backed by the state, making it one of the earliest examples of officially sanctioned paper money in the world. When the Italian explorer Marco Polo traveled to China in the 13th century, he wrote extensively about the Chinese use of paper currency, a concept that was still unfamiliar to most Europeans at the time. Paper money did not become widely used in Europe until several centuries later, as governments and banks gradually developed the financial systems needed to support it.\n\n【設問】\nPaper money was already common in Europe before it appeared in China.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文の記述順序とは逆で、中国での使用が先であり、ヨーロッパで広まったのは何世紀も後のことです。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13115
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of Paper Money",
+      "questionText": "Paper money was first used in China during the Tang Dynasty, around the 7th century CE, initially as a form of promissory note used by merchants to avoid carrying large amounts of heavy metal coins over long distances. By the time of the Song Dynasty, the government had begun issuing standardized paper currency backed by the state, making it one of the earliest examples of officially sanctioned paper money in the world. When the Italian explorer Marco Polo traveled to China in the 13th century, he wrote extensively about the Chinese use of paper currency, a concept that was still unfamiliar to most Europeans at the time. Paper money did not become widely used in Europe until several centuries later, as governments and banks gradually developed the financial systems needed to support it.\n\n【設問】\nThe Chinese government provided Marco Polo with a personal escort during his travels.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文にはマルコ・ポーロが紙幣について記録したことは書かれていますが、政府から護衛を提供されたかについては記述がありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13115
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Invention of Photography",
+      "questionText": "The first permanent photograph is generally credited to the French inventor Joseph Nicéphore Niépce, who captured an image using a process called heliography in 1826 or 1827, requiring an exposure time of about eight hours. Niépce later collaborated with Louis Daguerre, another Frenchman, who continued refining the process after Niépce's death and eventually introduced the daguerreotype in 1839, a method that dramatically reduced exposure times and produced sharper images. The daguerreotype quickly became popular for portrait photography, though sitting for a portrait still required subjects to remain still for several minutes at a time. Photography continued to evolve rapidly throughout the 19th century, eventually leading to the flexible film that made cameras more portable and accessible to the general public.\n\n【設問】\nNiépce's original photographic process required an exposure time of about eight hours.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13116
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Invention of Photography",
+      "questionText": "The first permanent photograph is generally credited to the French inventor Joseph Nicéphore Niépce, who captured an image using a process called heliography in 1826 or 1827, requiring an exposure time of about eight hours. Niépce later collaborated with Louis Daguerre, another Frenchman, who continued refining the process after Niépce's death and eventually introduced the daguerreotype in 1839, a method that dramatically reduced exposure times and produced sharper images. The daguerreotype quickly became popular for portrait photography, though sitting for a portrait still required subjects to remain still for several minutes at a time. Photography continued to evolve rapidly throughout the 19th century, eventually leading to the flexible film that made cameras more portable and accessible to the general public.\n\n【設問】\nThe daguerreotype required longer exposure times than Niépce's original process.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「dramatically reduced exposure times」とあり、設問文とは逆です。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13116
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Invention of Photography",
+      "questionText": "The first permanent photograph is generally credited to the French inventor Joseph Nicéphore Niépce, who captured an image using a process called heliography in 1826 or 1827, requiring an exposure time of about eight hours. Niépce later collaborated with Louis Daguerre, another Frenchman, who continued refining the process after Niépce's death and eventually introduced the daguerreotype in 1839, a method that dramatically reduced exposure times and produced sharper images. The daguerreotype quickly became popular for portrait photography, though sitting for a portrait still required subjects to remain still for several minutes at a time. Photography continued to evolve rapidly throughout the 19th century, eventually leading to the flexible film that made cameras more portable and accessible to the general public.\n\n【設問】\nNiépce and Daguerre both lived in Paris for their entire lives.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文には二人が共同で研究を進めたことは書かれていますが、生涯の居住地については記述がありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13116
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The First Moon Landing",
+      "questionText": "On July 20, 1969, the American spacecraft Apollo 11 successfully landed on the surface of the Moon, and astronaut Neil Armstrong became the first human being to walk on its surface, followed shortly afterward by fellow astronaut Buzz Aldrin. A third crew member, Michael Collins, remained in orbit around the Moon aboard the command module and did not walk on the lunar surface. The astronauts spent about two and a half hours outside the lunar module, collecting rock and soil samples and conducting experiments before returning safely to Earth. The mission was watched live on television by an estimated 600 million people worldwide, making it one of the most widely viewed events in human history at that time.\n\n【設問】\nNeil Armstrong was the first human being to walk on the Moon.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13117
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The First Moon Landing",
+      "questionText": "On July 20, 1969, the American spacecraft Apollo 11 successfully landed on the surface of the Moon, and astronaut Neil Armstrong became the first human being to walk on its surface, followed shortly afterward by fellow astronaut Buzz Aldrin. A third crew member, Michael Collins, remained in orbit around the Moon aboard the command module and did not walk on the lunar surface. The astronauts spent about two and a half hours outside the lunar module, collecting rock and soil samples and conducting experiments before returning safely to Earth. The mission was watched live on television by an estimated 600 million people worldwide, making it one of the most widely viewed events in human history at that time.\n\n【設問】\nAll three Apollo 11 astronauts walked on the lunar surface.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「Michael Collins, remained in orbit... and did not walk on the lunar surface」とあり、3人全員が月面を歩いたわけではありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13117
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The First Moon Landing",
+      "questionText": "On July 20, 1969, the American spacecraft Apollo 11 successfully landed on the surface of the Moon, and astronaut Neil Armstrong became the first human being to walk on its surface, followed shortly afterward by fellow astronaut Buzz Aldrin. A third crew member, Michael Collins, remained in orbit around the Moon aboard the command module and did not walk on the lunar surface. The astronauts spent about two and a half hours outside the lunar module, collecting rock and soil samples and conducting experiments before returning safely to Earth. The mission was watched live on television by an estimated 600 million people worldwide, making it one of the most widely viewed events in human history at that time.\n\n【設問】\nNASA's budget for the Apollo program was larger than that of any other US government project at the time.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文には月面着陸の様子や視聴者数は書かれていますが、予算規模の比較については記述がありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13117
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of Chess",
+      "questionText": "The exact origin of chess is debated among historians, but most evidence points to a game called chaturanga, which developed in India sometime before the 6th century CE and is considered an ancestor of modern chess. The game spread from India to Persia, where it became known as shatranj, and after the Islamic conquest of Persia, it continued to spread throughout the Middle East, North Africa, and eventually into Europe. As chess moved through different cultures, the rules and piece names were gradually adapted, and the game reached roughly its modern form in Europe by the late 15th century, when the queen and bishop gained their current movement abilities. Today, chess is played and studied competitively all over the world, with international tournaments and rankings overseen by a global governing body.\n\n【設問】\nChess is believed to have descended from a game called chaturanga that developed in India.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13118
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of Chess",
+      "questionText": "The exact origin of chess is debated among historians, but most evidence points to a game called chaturanga, which developed in India sometime before the 6th century CE and is considered an ancestor of modern chess. The game spread from India to Persia, where it became known as shatranj, and after the Islamic conquest of Persia, it continued to spread throughout the Middle East, North Africa, and eventually into Europe. As chess moved through different cultures, the rules and piece names were gradually adapted, and the game reached roughly its modern form in Europe by the late 15th century, when the queen and bishop gained their current movement abilities. Today, chess is played and studied competitively all over the world, with international tournaments and rankings overseen by a global governing body.\n\n【設問】\nChess reached its modern form immediately upon arriving in Europe, with no further changes to its rules.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「the rules and piece names were gradually adapted」とあり、ヨーロッパ到達後も段階的に変化しています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13118
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "The Origin of Chess",
+      "questionText": "The exact origin of chess is debated among historians, but most evidence points to a game called chaturanga, which developed in India sometime before the 6th century CE and is considered an ancestor of modern chess. The game spread from India to Persia, where it became known as shatranj, and after the Islamic conquest of Persia, it continued to spread throughout the Middle East, North Africa, and eventually into Europe. As chess moved through different cultures, the rules and piece names were gradually adapted, and the game reached roughly its modern form in Europe by the late 15th century, when the queen and bishop gained their current movement abilities. Today, chess is played and studied competitively all over the world, with international tournaments and rankings overseen by a global governing body.\n\n【設問】\nChess was invented simultaneously and independently in both India and China.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文にはチェスがインドからペルシャ、中東、ヨーロッパへと伝わった経緯が書かれていますが、中国での独自発生については記述がありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13118
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Vikings in North America",
+      "questionText": "Long before Christopher Columbus's voyages, Norse explorers led by Leif Erikson are believed to have reached North America around 1000 CE, establishing a small settlement in a region they called Vinland. Archaeological evidence supporting this includes the remains of a Norse settlement discovered at L'Anse aux Meadows in present-day Newfoundland, Canada, confirmed through excavations in the 1960s. The Norse settlement appears to have been short-lived, likely lasting only a few years, possibly due to conflicts with Indigenous peoples already living in the area or the difficulty of maintaining supply lines across the Atlantic. Unlike Columbus's voyages, the Norse expeditions to North America had little lasting impact on European awareness of the continent at the time, and the settlement was largely forgotten for centuries.\n\n【設問】\nLeif Erikson is believed to have reached North America around 1000 CE.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 0,
+      "explanation": [
+        "本文にそのまま記載されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13119
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Vikings in North America",
+      "questionText": "Long before Christopher Columbus's voyages, Norse explorers led by Leif Erikson are believed to have reached North America around 1000 CE, establishing a small settlement in a region they called Vinland. Archaeological evidence supporting this includes the remains of a Norse settlement discovered at L'Anse aux Meadows in present-day Newfoundland, Canada, confirmed through excavations in the 1960s. The Norse settlement appears to have been short-lived, likely lasting only a few years, possibly due to conflicts with Indigenous peoples already living in the area or the difficulty of maintaining supply lines across the Atlantic. Unlike Columbus's voyages, the Norse expeditions to North America had little lasting impact on European awareness of the continent at the time, and the settlement was largely forgotten for centuries.\n\n【設問】\nNo archaeological evidence of a Norse settlement in North America has ever been found.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 1,
+      "explanation": [
+        "本文には「the remains of a Norse settlement discovered at L'Anse aux Meadows」とあり、考古学的証拠が発見されています。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13119
+    },
+    {
+      "category": "tamatebako_english",
+      "subCategory": "論理的読解（GAB形式）",
+      "title": "Vikings in North America",
+      "questionText": "Long before Christopher Columbus's voyages, Norse explorers led by Leif Erikson are believed to have reached North America around 1000 CE, establishing a small settlement in a region they called Vinland. Archaeological evidence supporting this includes the remains of a Norse settlement discovered at L'Anse aux Meadows in present-day Newfoundland, Canada, confirmed through excavations in the 1960s. The Norse settlement appears to have been short-lived, likely lasting only a few years, possibly due to conflicts with Indigenous peoples already living in the area or the difficulty of maintaining supply lines across the Atlantic. Unlike Columbus's voyages, the Norse expeditions to North America had little lasting impact on European awareness of the continent at the time, and the settlement was largely forgotten for centuries.\n\n【設問】\nLeif Erikson later returned to North America for a second expedition.",
+      "options": [
+        "TRUE",
+        "UNTRUE",
+        "CANNOT SAY"
+      ],
+      "correctAnswer": 2,
+      "explanation": [
+        "本文には最初の到達と入植の失敗については書かれていますが、彼が再度渡航したかどうかについては記述がありません。"
+      ],
+      "difficulty": 3,
+      "status": "published",
+      "originalityNote": "史実・一般知識をもとに独自に書き下ろしたオリジナルの文章（既存の書籍・記事等からの引用なし）。",
+      "passageGroupId": 13119
+    }
+  ]
+}

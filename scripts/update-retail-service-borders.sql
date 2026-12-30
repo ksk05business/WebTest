@@ -1,0 +1,9 @@
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 366 AND company_name = 'イオン';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 367 AND company_name = 'セブン&アイ・ホールディングス';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用（テストセンター）。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 491 AND company_name = '三越伊勢丹';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用（テストセンター）。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 525 AND company_name = '高島屋';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 631 AND company_name = '阪急阪神百貨店';
+UPDATE company_borders SET test_type = '玉手箱', border_level = 'C', description = '玉手箱を使用。正答率6割以上が目安とされ、ボーダーは高くないとされる。' WHERE id = 662 AND company_name = 'ニトリ';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用（テストセンター）。新卒採用では正答率7割程度が目安とされる。' WHERE id = 710 AND company_name = 'オリエンタルランド';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'C', description = 'SPI3を使用（テストセンター）。正答率6割程度が目安とされる。' WHERE id = 743 AND company_name = '良品計画';
+UPDATE company_borders SET test_type = '玉手箱', border_level = 'B', description = '玉手箱を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 777 AND company_name = 'ローソン';

@@ -1,0 +1,14 @@
+UPDATE company_borders SET test_type = 'TG-WEB', border_level = 'B', description = 'TG-WEBを使用。業界一般の目安として正答率7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 387 AND company_name = '日本取引所グループ';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。正答率7割程度が目安とされる。' WHERE id = 503 AND company_name = 'ジェーシービー';
+UPDATE company_borders SET test_type = '玉手箱', border_level = 'B', description = '玉手箱を使用。正答率7割程度が目安とされる。' WHERE id = 507 AND company_name = 'オリックス';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 520 AND company_name = '三菱UFJニコス';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 573 AND company_name = 'SBI新生銀行';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 647 AND company_name = 'ゆうちょ銀行';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。正答率6〜7割程度が目安とされる。' WHERE id = 658 AND company_name = '千葉銀行';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 684 AND company_name = '福岡銀行';
+UPDATE company_borders SET test_type = '玉手箱', border_level = 'B', description = '玉手箱を使用（年度により異なる場合あり）。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 691 AND company_name = '横浜銀行';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = 'SPI3を使用（テストセンター）。他行よりやや難易度が高いとの声もある。' WHERE id = 693 AND company_name = '京都銀行';
+UPDATE company_borders SET test_type = '独自形式', border_level = 'B', description = '独自の適性検査「eF-1G」を使用。制限時間が非常に厳しく難易度が高いテストとして知られる。' WHERE id = 711 AND company_name = 'クレディセゾン';
+UPDATE company_borders SET test_type = '玉手箱', border_level = 'B', description = '玉手箱を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 750 AND company_name = '関西みらい銀行';
+UPDATE company_borders SET test_type = '玉手箱', border_level = 'B', description = '玉手箱を使用。業界一般の目安として正答率6〜7割程度とされる（企業別の詳細な数値は非公表）。' WHERE id = 758 AND company_name = 'オリエントコーポレーション';
+UPDATE company_borders SET test_type = 'SPI3', border_level = 'B', description = '総合職はSPI3（テストセンター）を使用。地域基幹職・一般職は玉手箱の場合あり。' WHERE id = 762 AND company_name = '日本郵政';

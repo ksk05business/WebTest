@@ -181,3 +181,8 @@ CommonMarkのflanking（開始・終了デリミタの判定）ルールによ�
 3. `npx next build`でビルドし、`out/blog/<slug>.html`に対して`node -e`のワンショットスクリプトで期待する文字列・クラスが含まれているかを機械的に確認する（太字化・CTA文言・コンポーネントのclassName等。目視だけでなくgrep/nodeでの確認を併用すると細かい崩れに気づきやすい）。
 4. `npm run pages:dev`相当（`wrangler pages dev out`）でローカルサーバーを起動し、ブラウザで実際の見た目を確認する。**この環境ではプロセスの停止漏れが頻発するため、起動前に必ず`netstat -ano | grep ":8788" | grep LISTENING`で残存プロセスを確認し、`Get-CimInstance Win32_Process`で`wrangler pages dev out`を検索して見つかったbash.exeの最上位（親が自セッションのシェルではないもの）を`taskkill //PID <pid> //T //F`で止めてから起動し直すこと**。子孫プロセスだけ個別に殺すと親が再度spawnしてしまい終わらない。
 5. サイトマップ（`/sitemap.xml`）に自動反映されているか確認する（新規追加時のみでよい）。
+
+## 構造化データ・llms.txt（自動出力）
+- ブログ詳細は BlogPosting（author/image/dateModified付き）・BreadcrumbList・FAQPage（faqがある記事のみ）のJSON-LDを自動出力する。記事側で追加作業は不要。
+- `/llms.txt`（`app/llms.txt/route.ts`）がビルド時に公開済み記事を自動で列挙する。AI検索向けの目録なので、新しいテスト種別ページを追加したらここにも載るか確認する。
+- sitemapのブログ記事には `lastModified`（= date）を付けている。
