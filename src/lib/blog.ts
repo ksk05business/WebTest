@@ -98,14 +98,48 @@ export function getAllBlogPosts(): BlogPost[] {
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
-// 記事下部の「関連記事」用。同じタグを多く共有する記事ほど上位に来るようスコアリングし、
-// 同点の場合は新しい記事を優先する。該当が無い場合は空配列を返す（呼び出し側でセクション自体を隠す）。
-export function getRelatedPosts(currentSlug: string, tags: string[], limit = 2): BlogPost[] {
-  const tagSet = new Set(tags);
-  return getAllBlogPosts()
-    .filter((post) => post.slug !== currentSlug)
-    .map((post) => ({ post, score: post.tags.filter((t) => tagSet.has(t)).length }))
-    .sort((a, b) => b.score - a.score || (a.post.date < b.post.date ? 1 : -1))
+// 記事下部の「関連記事」用。同じタグを多く共有する記事ほど上位に来るようスコアリングする。
+// ただしタグだけで選ぶと、新しい記事や汎用タグの多い記事にリンクが集中し、どこからもリンクされない記事
+// （内部リンクがゼロの孤立ページ）が大量に出て、検索エンジンにインデックスされにくくなる。
+// そのため、すでに多くリンクされている記事にはペナルティを付け、全記事が最低1回は関連記事に
+// 載るようリンクを分散させる（ビルド時に全記事分を一度だけ計算して使い回す）。
+const RELATED_LIMIT = 4;
+const RELATED_INBOUND_PENALTY = 3;
+const TAG_SCORE = 10;
+
+let relatedMapCache: Map<string, string[]> | null = null;
+
+function buildRelatedMap(): Map<string, string[]> {
+  const posts = getAllBlogPosts();
+  const inbound = new Map<string, number>(posts.map((p) => [p.slug, 0]));
+  const result = new Map<string, string[]>();
+
+  // 並び順をslug順に固定し、ビルドごとに結果が変わらないようにする。
+  const ordered = [...posts].sort((a, b) => (a.slug < b.slug ? -1 : 1));
+  for (const post of ordered) {
+    const tagSet = new Set(post.tags);
+    const picked = posts
+      .filter((other) => other.slug !== post.slug)
+      .map((other) => ({
+        other,
+        score:
+          other.tags.filter((t) => tagSet.has(t)).length * TAG_SCORE -
+          (inbound.get(other.slug) ?? 0) * RELATED_INBOUND_PENALTY,
+      }))
+      .sort((a, b) => b.score - a.score || (a.other.date < b.other.date ? 1 : -1) || (a.other.slug < b.other.slug ? -1 : 1))
+      .slice(0, RELATED_LIMIT)
+      .map(({ other }) => other.slug);
+    result.set(post.slug, picked);
+    for (const slug of picked) inbound.set(slug, (inbound.get(slug) ?? 0) + 1);
+  }
+  return result;
+}
+
+// 該当が無い場合は空配列を返す（呼び出し側でセクション自体を隠す）。
+export function getRelatedPosts(currentSlug: string, _tags?: string[], limit = RELATED_LIMIT): BlogPost[] {
+  relatedMapCache ??= buildRelatedMap();
+  return (relatedMapCache.get(currentSlug) ?? [])
     .slice(0, limit)
-    .map(({ post }) => post);
+    .map((slug) => getBlogPost(slug))
+    .filter((post): post is BlogPost => post !== null);
 }
